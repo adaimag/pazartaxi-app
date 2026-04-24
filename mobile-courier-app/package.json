@@ -1,0 +1,20 @@
+{
+  "name": "pazartaxi-courier-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~53.0.9",
+    "expo-location": "~18.1.5",
+    "react": "19.0.0",
+    "react-native": "0.79.2",
+    "react-native-maps": "1.20.1",
+    "socket.io-client": "^4.8.1"
+  }
+}
